@@ -987,3 +987,144 @@ body::before { display: none !important; }
     max-width: 280px !important;
   }
 }
+
+
+/* =========================================================
+   NOVEMBER 30 FINISHING PASS
+   - Fixed floral canopy on the opening screen (not attached to doors)
+   - Remove the letter salutation and give the note more breathing room
+   - Gentle FOREVER pulse
+   - Three offset folded-paper frame lines
+   - Soft watercolor washes behind the full invitation
+   ========================================================= */
+
+/* Opening screen: keep the floral canopy stationary while the doors open. */
+.intro-screen {
+  background-color: #f8eff8 !important;
+  background-image:
+    radial-gradient(ellipse at 18% 22%, rgba(206, 151, 211, .16), transparent 42%),
+    radial-gradient(ellipse at 82% 78%, rgba(238, 170, 220, .16), transparent 45%),
+    linear-gradient(135deg, #fbf5fb 0%, #f8eff8 52%, #fdf4fa 100%) !important;
+}
+.intro-screen .intro-door {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+.intro-screen .intro-floral-top {
+  position: absolute;
+  z-index: 4;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 1450px);
+  height: auto;
+  max-height: 31vh;
+  object-fit: contain;
+  object-position: top center;
+  pointer-events: none;
+  user-select: none;
+  transition: none;
+}
+.intro-screen.is-opening .intro-floral-top {
+  opacity: 1;
+}
+/* Remove any older flower images left inside the moving door panels. */
+.intro-screen .intro-door img.intro-flower { display: none !important; }
+
+/* Three fine, slightly offset paper outlines on the opening screen. */
+.intro-screen::before,
+.intro-screen::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 6;
+}
+.intro-screen::before {
+  inset: 9px;
+  border: 1px solid rgba(190, 112, 181, .70);
+  box-shadow:
+    0 0 0 5px rgba(255,255,255,.42),
+    0 0 0 6px rgba(190,112,181,.52),
+    4px 3px 0 9px rgba(255,255,255,.30),
+    4px 3px 0 10px rgba(190,112,181,.40);
+}
+.intro-screen::after {
+  inset: 15px 13px 13px 15px;
+  border: 1px solid rgba(190, 112, 181, .35);
+  z-index: 6;
+}
+
+/* The invitation background now has soft watercolor-like lilac washes. */
+.invitation-page {
+  background-color: #fff5fc !important;
+  background-image:
+    radial-gradient(ellipse 38% 24% at 4% 8%, rgba(190, 139, 218, .25), transparent 75%),
+    radial-gradient(ellipse 34% 28% at 96% 18%, rgba(235, 159, 218, .20), transparent 76%),
+    radial-gradient(ellipse 42% 30% at 8% 56%, rgba(202, 162, 225, .16), transparent 76%),
+    radial-gradient(ellipse 38% 28% at 92% 78%, rgba(231, 161, 220, .19), transparent 76%),
+    radial-gradient(ellipse 55% 25% at 50% 100%, rgba(194, 151, 222, .18), transparent 78%),
+    linear-gradient(135deg, #fff8fd 0%, #fceefa 48%, #fff6fc 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* Three folded-paper outlines around the full invitation. */
+.invitation-page::after {
+  inset: 18px !important;
+  border: 1px solid rgba(190, 112, 181, .76) !important;
+  box-shadow:
+    0 0 0 5px rgba(255,255,255,.40),
+    0 0 0 6px rgba(190,112,181,.58),
+    4px 3px 0 9px rgba(255,255,255,.30),
+    4px 3px 0 10px rgba(190,112,181,.44),
+    -4px -3px 0 13px rgba(255,255,255,.26),
+    -4px -3px 0 14px rgba(190,112,181,.32) !important;
+}
+
+/* Remove the salutation and let the story itself fill the note card. */
+.story-letter-content {
+  padding-top: clamp(30px, 5vh, 58px) !important;
+  padding-bottom: clamp(28px, 4vh, 48px) !important;
+}
+.story-letter-content h3 { display: none !important; }
+.story-letter-content > p:not(.story-claim) {
+  font-size: clamp(1.12rem, 1.8vw, 1.48rem) !important;
+  line-height: 1.58 !important;
+  margin-top: .9em !important;
+  margin-bottom: 1.05em !important;
+}
+.story-claim {
+  margin-top: 1.05em !important;
+  margin-bottom: .85em !important;
+  line-height: 1.35 !important;
+}
+.story-claim span {
+  display: inline-block;
+  animation: foreverSoftPulse 2.4s ease-in-out infinite;
+  transform-origin: center;
+  text-shadow: 0 0 0 rgba(197, 55, 139, 0);
+}
+@keyframes foreverSoftPulse {
+  0%, 100% { transform: scale(1); text-shadow: 0 0 0 rgba(197,55,139,0); }
+  50% { transform: scale(1.055); text-shadow: 0 0 15px rgba(197,55,139,.34); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-claim span { animation: none !important; }
+  .intro-screen .intro-floral-top { transition: none !important; }
+}
+
+@media (max-width: 600px) {
+  .intro-screen .intro-floral-top {
+    width: 118%;
+    max-width: none;
+    max-height: 25vh;
+    top: 0;
+  }
+  .intro-screen::before { inset: 6px; }
+  .intro-screen::after { inset: 11px 9px 9px 11px; }
+  .invitation-page::after { inset: 10px !important; }
+  .story-letter-content > p:not(.story-claim) {
+    font-size: 1.08rem !important;
+    line-height: 1.5 !important;
+  }
+}
