@@ -3,239 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Kingkham &amp; Dhritiman · 18 January 2027</title>
   <meta name="description" content="Join us to celebrate the wedding of Kingkham and Dhritiman on 18 January 2027 at Kingkham's Own Residency, Silonijan.">
   <meta name="robots" content="noindex">
-
   <meta property="og:title" content="Kingkham &amp; Dhritiman, 18 January 2027">
   <meta property="og:description" content="We're getting married! Join us for our special day.">
   <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1200&amp;q=70">
   <meta property="og:type" content="website">
-
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f6f4ef'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23161616'%3EKD%3C/text%3E%3C/svg%3E">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Julius+Sans+One&family=Karla:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Julius+Sans+One&family=Karla:wght@300;400;500&family=Parisienne&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/edited.css">
 </head>
-
 <body class="intro-locked">
-  
+  <!-- Opening screen: click the monogram to open the invitation -->
+  <section class="intro-screen" id="intro-screen" aria-label="Open wedding invitation">
+    <div class="intro-door intro-door-left" aria-hidden="true">
+      <img class="intro-flower intro-flower-top-left" src="assets/img/pink-floral-top-right.png" alt="">
+    </div>
+    <div class="intro-door intro-door-right" aria-hidden="true">
+      <img class="intro-flower intro-flower-top-right" src="assets/img/pink-floral-top-right.png" alt="">
+    </div>
+    <button class="intro-logo-button" id="open-invitation" type="button" aria-label="Open the wedding invitation">
+      <img src="assets/img/KD-floral-monogram-transparent.png" alt="KD — click to open the wedding invitation">
+    </button>
+    <p class="intro-tap-hint" aria-hidden="true">TAP TO OPEN</p>
+  </section>
 
-<!-- Opening screen: click the monogram to open the invitation -->
-<section class="intro-screen" id="intro-screen" aria-label="Open wedding invitation">
-
-  <div class="intro-door intro-door-left" aria-hidden="true">
-    <img
-      class="intro-flower intro-flower-bottom-left"
-      src="assets/img/dried-flowers-corner-cropped.png"
-      alt=""
-    >
-  </div>
-
-  <div class="intro-door intro-door-right" aria-hidden="true">
-    <img
-      class="intro-flower intro-flower-top-right"
-      src="assets/img/dried-flowers-corner-cropped.png"
-      alt=""
-    >
-  </div>
-
-  <button class="intro-logo-button" id="open-invitation" type="button" aria-label="Open the wedding invitation">
-    <img src="assets/img/KD-floral-monogram-transparent.png" alt="KD — click to open the wedding invitation">
-  </button>
-
-<p class="intro-tap-hint" aria-hidden="true">TAP TO OPEN</p>
-
-</section>
   <!-- Background animations -->
   <div class="ambient-particles" aria-hidden="true"></div>
-
   <div class="floating-leaves" aria-hidden="true">
-    <span class="leaf leaf-1"></span>
-    <span class="leaf leaf-2"></span>
-    <span class="leaf leaf-3"></span>
-    <span class="leaf leaf-4"></span>
-    <span class="leaf leaf-5"></span>
-    <span class="leaf leaf-6"></span>
-    <span class="leaf leaf-7"></span>
-    <span class="leaf leaf-8"></span>
-    <span class="leaf leaf-9"></span>
-    <span class="leaf leaf-10"></span>
+    <span class="leaf leaf-1"></span><span class="leaf leaf-2"></span>
+    <span class="leaf leaf-3"></span><span class="leaf leaf-4"></span>
+    <span class="leaf leaf-5"></span><span class="leaf leaf-6"></span>
+    <span class="leaf leaf-7"></span><span class="leaf leaf-8"></span>
+    <span class="leaf leaf-9"></span><span class="leaf leaf-10"></span>
   </div>
-
   <div class="light-sweep" aria-hidden="true"></div>
 
-  <!-- Entire invitation: corner decorations span this wrapper -->
   <div class="invitation-page">
-    <!-- Four corners cropped from the single botanical frame image -->
-    <div class="botanical-frame corner-tl" aria-hidden="true"></div>
-    <div class="botanical-frame corner-tr" aria-hidden="true"></div>
-    <div class="botanical-frame corner-bl" aria-hidden="true"></div>
-    <div class="botanical-frame corner-br" aria-hidden="true"></div>
-
     <!-- COVER -->
     <header class="hero">
       <div class="monogram" aria-hidden="true">
-        <img
-          class="monogram-image"
-          src="assets/img/KD-floral-monogram-transparent.png"
-          alt=""
-        >
+        <img class="monogram-image" src="assets/img/KD-floral-monogram-transparent.png" alt="">
       </div>
-
       <h1>
         <span class="name-line">Kingkham</span>
         <span class="amp">&amp;</span>
         <span class="name-line">Dhritiman</span>
       </h1>
-
       <p class="hero-date">18 . 01 . 2027</p>
-
       <div class="date-ornament" aria-hidden="true">
-        <span class="ornament-line"></span>
-        <span class="ornament-star">✦</span>
-        <span class="ornament-line"></span>
+        <span class="ornament-line"></span><span class="ornament-star">✦</span><span class="ornament-line"></span>
       </div>
-
-      <a
-        class="scroll-hint"
-        href="#story"
-        aria-label="Scroll to see the details"
-      >
-        <span></span>
-      </a>
+      <a class="scroll-hint" href="#story" aria-label="Scroll to see the details"><span></span></a>
     </header>
 
     <main>
-      <!-- OUR STORY -->
-      <section class="story reveal" id="story">
-        <p>
-          "Hey! AECian?"
-          Two little words that started our story 10 years ago.
-          A simple hello to a love that grew with time, life has brought us here — ready to tie our hearts together and begin our forever.
-        </p>
-
-        <p>
-          As we turn the page to our most beautiful chapter yet, we would love for you to be there with us and come bless us in
-        </p>
-
-        <p class="story-claim">
-          The beginning of our "forever"
-        </p>
+      <!-- INTERACTIVE OUR STORY CARD -->
+      <section class="story reveal" id="story" aria-label="Our story">
+        <div class="story-card" id="story-card">
+          <div class="story-card-inner">
+            <div class="story-card-face story-card-front">
+              <button class="story-card-open" id="story-card-open" type="button" aria-expanded="false" aria-controls="story-letter">
+                <span class="story-card-heart" aria-hidden="true">♥</span>
+                <span class="story-card-title">Our Story</span>
+                <span class="story-card-prompt">Tap to read</span>
+              </button>
+            </div>
+            <div class="story-card-face story-card-back" id="story-letter" aria-hidden="true">
+              <div class="story-letter-content">
+                <h3>Dear Friends &amp; Family,</h3>
+                <p>"Hey! AECian?" Two little words that started our story 10 years ago. A simple hello to a love that grew with time; life has brought us here — ready to tie our hearts together and begin our forever.</p>
+                <p>As we turn the page to our most beautiful chapter yet, we would love for you to be there with us and come bless us in</p>
+                <p class="story-claim">The beginning of our<br><span>FOREVER</span></p>
+                <button class="story-card-close" id="story-card-close" type="button">Close note</button>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- COUNTDOWN -->
-      <section
-        class="countdown reveal"
-        aria-label="Countdown to the wedding"
-      >
+      <section class="countdown reveal" aria-label="Countdown to the wedding">
         <h2 class="script-title">Not Long Now...</h2>
-
         <div class="countdown-grid" id="countdown">
-          <div class="cd-box">
-            <span class="cd-num" id="cd-days">–</span>
-            <span class="cd-label">Days</span>
-          </div>
-
-          <div class="cd-box">
-            <span class="cd-num" id="cd-hours">–</span>
-            <span class="cd-label">Hours</span>
-          </div>
-
-          <div class="cd-box">
-            <span class="cd-num" id="cd-minutes">–</span>
-            <span class="cd-label">Minutes</span>
-          </div>
-
-          <div class="cd-box">
-            <span class="cd-num" id="cd-seconds">–</span>
-            <span class="cd-label">Seconds</span>
-          </div>
+          <div class="cd-box"><span class="cd-num" id="cd-days">–</span><span class="cd-label">Days</span></div>
+          <div class="cd-box"><span class="cd-num" id="cd-hours">–</span><span class="cd-label">Hours</span></div>
+          <div class="cd-box"><span class="cd-num" id="cd-minutes">–</span><span class="cd-label">Minutes</span></div>
+          <div class="cd-box"><span class="cd-num" id="cd-seconds">–</span><span class="cd-label">Seconds</span></div>
         </div>
       </section>
 
       <!-- WEDDING SCHEDULE -->
       <section class="schedule" id="schedule">
         <h2 class="script-title reveal">Our Day...</h2>
-
         <article class="event reveal">
           <p class="event-time">09:00 am onwards</p>
           <h3 class="event-name">Wedding Ceremony</h3>
           <p class="event-venue">Kingkham's Own Residency</p>
-          <p class="event-address">
-            House No. 30, Near Bharat Gas Agency, Silonijan
-          </p>
-
-          <a
-            class="btn-location"
-            href="https://maps.app.goo.gl/iZ9JfuS4ocxBnyNY8"
-            target="_blank"
-            rel="noopener"
-          >
-            Show location
-          </a>
-
-          <p class="dress-code reveal">
-            Dress code · <em>Traditional &amp; Formal</em>
-          </p>
+          <p class="event-address">House No. 30, Near Bharat Gas Agency, Silonijan</p>
+          <a class="btn-location" href="https://maps.app.goo.gl/iZ9JfuS4ocxBnyNY8" target="_blank" rel="noopener">Show location</a>
+          <p class="dress-code reveal">Dress code · <em>Traditional &amp; Formal</em></p>
         </article>
       </section>
 
       <!-- GALLERY -->
       <section class="gallery reveal" id="gallery">
         <h2 class="script-title">our moments...</h2>
-
-        <div class="gallery-grid">
-          <img
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-            alt="The couple holding hands"
-            loading="lazy"
-          >
-          <img
-            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-            alt="Walking in the rain"
-            loading="lazy"
-          >
-          <img
-            src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-            alt="Party sparklers"
-            loading="lazy"
-          >
-          <img
-            src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-            alt="The couple's exit"
-            loading="lazy"
-          >
-          <img
-            src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-            alt="The reception table"
-            loading="lazy"
-          >
-          <img
-            src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-            alt="Hands intertwined"
-            loading="lazy"
-          >
+        <div class="gallery-carousel" id="wedding-gallery" aria-label="Wedding photo carousel">
+          <button class="gallery-arrow gallery-arrow-prev" type="button" aria-label="Previous photo">&#10094;</button>
+          <div class="gallery-grid" id="gallery-track" aria-live="polite">
+            <img class="gallery-slide is-active" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The couple holding hands" loading="lazy" data-slide="0">
+            <img class="gallery-slide" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Walking in the rain" loading="lazy" data-slide="1">
+            <img class="gallery-slide" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Party sparklers" loading="lazy" data-slide="2">
+            <img class="gallery-slide" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The couple's exit" loading="lazy" data-slide="3">
+            <img class="gallery-slide" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The reception table" loading="lazy" data-slide="4">
+            <img class="gallery-slide" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Hands intertwined" loading="lazy" data-slide="5">
+          </div>
+          <button class="gallery-arrow gallery-arrow-next" type="button" aria-label="Next photo">&#10095;</button>
+          <div class="gallery-pagination" id="gallery-pagination" aria-label="Choose a photo">
+            <button type="button" class="is-active" aria-label="Show photo 1" aria-current="true"></button>
+            <button type="button" aria-label="Show photo 2"></button>
+            <button type="button" aria-label="Show photo 3"></button>
+            <button type="button" aria-label="Show photo 4"></button>
+            <button type="button" aria-label="Show photo 5"></button>
+            <button type="button" aria-label="Show photo 6"></button>
+          </div>
         </div>
-
-        <p class="gallery-credit">Placeholder photos · Unsplash</p>
+        <p class="gallery-credit">Swipe or use the arrows to explore our moments</p>
       </section>
 
       <!-- QUOTE -->
       <section class="quote reveal">
-        <p>
-          "And then choosing each other, every day,<br>
-          as if for the first time."
-        </p>
+        <p>"And then choosing each other, every day,<br>as if for the first time."</p>
       </section>
     </main>
 
-    <!-- FOOTER: this is the end of the invitation page -->
     <footer class="footer">
       <p class="footer-names">Kingkham &amp; Dhritiman</p>
       <p class="footer-date">18 . 01 . 2027 · Silonijan</p>
@@ -243,25 +149,94 @@
     </footer>
   </div>
 
-  <!-- Gallery lightbox -->
-  <dialog id="lightbox" aria-label="Enlarged photo">
-    <img src="" alt="">
-  </dialog>
+  <dialog id="lightbox" aria-label="Enlarged photo"><img src="" alt=""></dialog>
 
   <script>
     (function () {
       const intro = document.getElementById("intro-screen");
       const openButton = document.getElementById("open-invitation");
-      if (!intro || !openButton) return;
-      openButton.addEventListener("click", function () {
-        if (intro.classList.contains("is-opening")) return;
-        intro.classList.add("is-opening");
-        openButton.disabled = true;
-        window.setTimeout(function () {
-          intro.hidden = true;
-          document.body.classList.remove("intro-locked");
-        }, 1450);
-      });
+      if (intro && openButton) {
+        openButton.addEventListener("click", function () {
+          if (intro.classList.contains("is-opening")) return;
+          intro.classList.add("is-opening");
+          openButton.disabled = true;
+          window.setTimeout(function () {
+            intro.hidden = true;
+            document.body.classList.remove("intro-locked");
+          }, 1450);
+        });
+      }
+
+      const story = document.getElementById("story");
+      const storyOpen = document.getElementById("story-card-open");
+      const storyClose = document.getElementById("story-card-close");
+      const storyLetter = document.getElementById("story-letter");
+      function setStoryOpen(isOpen) {
+        if (!story || !storyOpen || !storyLetter) return;
+        story.classList.toggle("is-open", isOpen);
+        storyOpen.setAttribute("aria-expanded", String(isOpen));
+        storyLetter.setAttribute("aria-hidden", String(!isOpen));
+      }
+      if (storyOpen) storyOpen.addEventListener("click", function () { setStoryOpen(true); });
+      if (storyClose) storyClose.addEventListener("click", function () { setStoryOpen(false); });
+
+      // Accessible, touch-friendly wedding photo carousel.
+      const gallery = document.getElementById("wedding-gallery");
+      if (gallery) {
+        const slides = Array.from(gallery.querySelectorAll(".gallery-slide"));
+        const dots = Array.from(gallery.querySelectorAll(".gallery-pagination button"));
+        const previous = gallery.querySelector(".gallery-arrow-prev");
+        const next = gallery.querySelector(".gallery-arrow-next");
+        let activeIndex = 0;
+        let touchStartX = 0;
+        let touchStartY = 0;
+        function showSlide(index) {
+          activeIndex = (index + slides.length) % slides.length;
+          slides.forEach(function (slide, i) {
+            slide.classList.toggle("is-active", i === activeIndex);
+            slide.classList.toggle("is-prev", i === (activeIndex - 1 + slides.length) % slides.length);
+            slide.classList.toggle("is-next", i === (activeIndex + 1) % slides.length);
+            slide.setAttribute("aria-hidden", String(i !== activeIndex));
+            slide.tabIndex = i === activeIndex ? 0 : -1;
+          });
+          dots.forEach(function (dot, i) {
+            const selected = i === activeIndex;
+            dot.classList.toggle("is-active", selected);
+            if (selected) dot.setAttribute("aria-current", "true");
+            else dot.removeAttribute("aria-current");
+          });
+        }
+        if (previous) previous.addEventListener("click", function () { showSlide(activeIndex - 1); });
+        if (next) next.addEventListener("click", function () { showSlide(activeIndex + 1); });
+        dots.forEach(function (dot, i) { dot.addEventListener("click", function () { showSlide(i); }); });
+        slides.forEach(function (slide, i) {
+          slide.addEventListener("click", function (event) {
+            if (i !== activeIndex) {
+              event.preventDefault();
+              event.stopPropagation();
+              showSlide(i);
+            }
+          });
+        });
+        gallery.addEventListener("touchstart", function (event) {
+          if (!event.changedTouches.length) return;
+          touchStartX = event.changedTouches[0].clientX;
+          touchStartY = event.changedTouches[0].clientY;
+        }, { passive: true });
+        gallery.addEventListener("touchend", function (event) {
+          if (!event.changedTouches.length) return;
+          const dx = event.changedTouches[0].clientX - touchStartX;
+          const dy = event.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+            showSlide(activeIndex + (dx < 0 ? 1 : -1));
+          }
+        }, { passive: true });
+        gallery.addEventListener("keydown", function (event) {
+          if (event.key === "ArrowLeft") { event.preventDefault(); showSlide(activeIndex - 1); }
+          if (event.key === "ArrowRight") { event.preventDefault(); showSlide(activeIndex + 1); }
+        });
+        showSlide(0);
+      }
     }());
   </script>
   <script src="js/main.js"></script>
