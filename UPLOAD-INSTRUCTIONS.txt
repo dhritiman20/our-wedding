@@ -1,0 +1,22 @@
+WEDDING WEBSITE UPDATE — UPLOAD INSTRUCTIONS
+
+This package contains only the files to add or replace in your existing GitHub repository.
+
+FILES TO REPLACE:
+- index.html
+- css/edited.css
+
+NEW / UPDATED IMAGE ASSETS:
+- assets/img/pink-floral-top-right.png
+- assets/img/pink-floral-bottom-left.png
+- assets/img/KD-floral-monogram-transparent.png
+
+IMPORTANT:
+- Keep your existing css/style.css unchanged.
+- Keep your existing js/main.js unchanged.
+- Keep all other existing assets and folders.
+- Upload the three image files into the existing assets/img/ folder (do not delete other images).
+- Replace index.html at the repository root.
+- Replace css/edited.css inside the css folder.
+
+The package does not overwrite the full repository. It contains only the changed website files and the image assets they reference.
