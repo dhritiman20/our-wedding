@@ -2165,3 +2165,45 @@ body:not(.intro-locked)::before {
     width: 43vw !important; height: 31vh !important;
   }
 }
+
+
+/* FINAL FIX — visible fixed botanical branches on every invitation section. */
+html, body { background-color: #faf8f2 !important; }
+body:not(.intro-locked)::before {
+  content: "" !important; position: fixed !important; inset: 0 !important;
+  z-index: 0 !important; pointer-events: none !important;
+  background: #faf8f2 !important; background-image: none !important;
+}
+.botanical-corners {
+  display: block !important; position: fixed !important; inset: 0 !important;
+  z-index: 1 !important; pointer-events: none !important; overflow: hidden !important;
+}
+.botanical-corner {
+  position: absolute !important; display: block !important;
+  background-repeat: no-repeat !important; background-size: contain !important;
+  opacity: 1 !important;
+}
+.botanical-corner-tl {
+  top: 0 !important; left: 0 !important;
+  width: min(42vw, 560px) !important; height: min(46vh, 500px) !important;
+  background-image: url("../assets/img/hero-botanical-tl.png") !important;
+  background-position: left top !important;
+}
+.botanical-corner-br {
+  right: 0 !important; bottom: 0 !important;
+  width: min(42vw, 560px) !important; height: min(46vh, 500px) !important;
+  background-image: url("../assets/img/hero-botanical-br.png") !important;
+  background-position: right bottom !important;
+}
+.invitation-page { position: relative !important; z-index: 2 !important; background: transparent !important; }
+.floating-leaves { position: fixed !important; z-index: 3 !important; pointer-events: none !important; }
+.floating-leaves .leaf {
+  opacity: .65 !important;
+  background: linear-gradient(135deg, #fff4cf 0%, #e9cc83 48%, #b58a3f 100%) !important;
+  box-shadow: 0 0 7px rgba(255,239,190,.98), 0 0 16px rgba(225,190,112,.82), 0 0 28px rgba(205,169,94,.58) !important;
+  filter: drop-shadow(0 0 7px rgba(224,192,125,.86)) !important;
+}
+@media (max-width: 600px) {
+  .botanical-corner-tl { top: 0 !important; left: 0 !important; width: 48vw !important; height: 35vh !important; }
+  .botanical-corner-br { right: 0 !important; bottom: 0 !important; width: 48vw !important; height: 35vh !important; }
+}
