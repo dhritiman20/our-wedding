@@ -1637,3 +1637,143 @@ body:not(.intro-locked)::before {
     height: 100lvh !important;
   }
 }
+/* =========================================================
+   APPROVED IVORY + CHAMPAGNE BOTANICAL THEME
+   Palette-only update. Existing structure, animations, cards,
+   gallery, music control and mobile scroll behaviour are retained.
+   ========================================================= */
+:root {
+  --theme-ivory: #faf8f2;
+  --theme-gold: #927747;
+  --theme-gold-deep: #80683f;
+  --theme-gold-line: rgba(174, 146, 94, .68);
+  --theme-plum: #542044;
+}
+
+/* Replace the lavender watercolor layer with a warm ivory paper base. */
+body,
+.invitation-page {
+  background-color: var(--theme-ivory) !important;
+  background-image: none !important;
+  color: var(--theme-gold-deep) !important;
+}
+body::before,
+body:not(.intro-locked)::before {
+  background-color: var(--theme-ivory) !important;
+  background-image: none !important;
+  opacity: 1 !important;
+}
+
+/* Fine champagne botanical line-art at the viewport edges.
+   Fixed overlay avoids stretching on long pages and remains stable in Chrome mobile. */
+body::after {
+  content: "" !important;
+  display: block !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+  background-image: url("../assets/img/champagne-botanical-corners.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+  opacity: .78 !important;
+}
+
+/* Remove the scattered lavender particles; the edge botanicals replace them. */
+.ambient-particles,
+.floating-leaves,
+.light-sweep {
+  display: none !important;
+}
+
+/* Main-page typography: readable muted champagne, not pale yellow. */
+.hero h1,
+.hero .name-line,
+.hero .amp,
+.hero-date,
+.date-ornament,
+.date-ornament .ornament-star,
+.date-ornament .ornament-line,
+.script-title,
+.countdown .cd-num,
+.countdown .cd-label,
+.event-time,
+.event-location-lines,
+.event-location-lines p,
+.gallery-credit,
+.quote p,
+.footer-names,
+.footer-date,
+.footer-demo,
+.scroll-hint span {
+  color: var(--theme-gold-deep) !important;
+}
+.date-ornament .ornament-line,
+.scroll-hint span {
+  background-color: var(--theme-gold-line) !important;
+}
+.footer {
+  border-color: var(--theme-gold-line) !important;
+}
+.btn-location {
+  color: var(--theme-gold-deep) !important;
+  border-color: var(--theme-gold) !important;
+  background: transparent !important;
+}
+.btn-location:hover,
+.btn-location:focus-visible {
+  color: var(--theme-ivory) !important;
+  background: var(--theme-gold-deep) !important;
+}
+.gallery-pagination button { background: rgba(146, 119, 71, .28) !important; }
+.gallery-pagination button.is-active { background: var(--theme-gold) !important; }
+
+/* Preserve the approved plum story card and its white lettering exactly. */
+.story-card-front {
+  background: linear-gradient(135deg, #65304f 0%, #542044 58%, #402039 100%) !important;
+}
+.story-card-front,
+.story-card-front * {
+  color: #fff !important;
+}
+.story-card-back {
+  color: inherit;
+}
+
+/* Opening page: ivory field, existing purple canopy, original plum KD logo.
+   Only the artwork background and TAP TO OPEN treatment are recoloured. */
+.intro-screen {
+  background: var(--theme-ivory) !important;
+  background-color: var(--theme-ivory) !important;
+}
+.intro-screen .intro-door {
+  background-color: var(--theme-ivory) !important;
+  background-image: url("../assets/img/opening-screen-background-clean-ivory.webp") !important;
+}
+.intro-screen .intro-tap-hint {
+  color: var(--theme-gold-deep) !important;
+  text-shadow: 0 1px 8px rgba(255,255,255,.82) !important;
+}
+
+@media (max-width: 600px) {
+  body::after {
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    opacity: .66 !important;
+  }
+  .intro-screen .intro-door {
+    background-color: var(--theme-ivory) !important;
+    background-image: url("../assets/img/opening-screen-mobile-ivory.webp") !important;
+    background-size: 100vw 100dvh !important;
+    background-repeat: no-repeat !important;
+  }
+  .intro-screen .intro-tap-hint {
+    color: var(--theme-gold-deep) !important;
+  }
+  /* Keep the floating music control visually distinct and unchanged in position. */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after { opacity: .66 !important; }
+}
