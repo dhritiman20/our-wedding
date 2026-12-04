@@ -2362,3 +2362,51 @@ body:not(.intro-locked)::after {
   .invitation-message .invitation-name { font-size: 1.55rem !important; }
   .invitation-message .invitation-family { font-size: .73rem !important; }
 }
+
+
+/* =========================================================
+   FINAL MASTER OVERRIDES — 04 DEC 2026
+   Source: user's latest wedding-main(3).zip
+   Keep the existing gold KD PNG and pulse animation; remove legacy
+   purple recolouring and all opening-screen frame/seam decorations.
+   ========================================================= */
+html, body {
+  margin: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+}
+.intro-screen {
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  margin: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.intro-screen::before,
+.intro-screen::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.intro-screen .intro-door,
+.intro-screen .intro-door-left,
+.intro-screen .intro-door-right {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.intro-screen .intro-logo-button {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+.intro-screen .intro-logo-button img {
+  display: block !important;
+  filter: none !important;
+  -webkit-filter: none !important;
+}
