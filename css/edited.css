@@ -2187,22 +2187,10 @@ body:not(.intro-locked)::after {
 }
 
 
-/* MOBILE COVER REFINEMENT — invitation wording raised; names centred in the viewport. */
-@media (max-width: 600px) {
-  .hero { position: relative !important; }
+/* MOBILE ONLY — move invitation wording down by half the gap while keeping the names and all following elements fixed. */
+@media (max-width:600px) {
   .hero .hero-invitation {
-    position: relative !important;
-    transform: translateY(-170px) !important;
-    text-transform: none !important;
-    letter-spacing: .08em !important;
-    font-size: clamp(.82rem, 3.05vw, .96rem) !important;
-    line-height: 1.8 !important;
-    margin-bottom: .9rem !important;
-  }
-  .hero h1,
-  .hero .hero-date,
-  .hero .date-ornament {
-    position: relative !important;
-    transform: translateY(-95px) !important;
+    margin-top:6rem !important;
+    margin-bottom:calc(.9rem - 6rem) !important;
   }
 }
