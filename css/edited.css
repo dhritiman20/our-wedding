@@ -2147,3 +2147,19 @@ body:not(.intro-locked)::after {
     opacity: .95 !important;
   }
 }
+
+
+/* FINAL FIX — remove only the unwanted main-page monogram and vertical seams.
+   Keep the opening KD mark, botanical artwork, leaves, and all other styling. */
+.invitation-page .hero .monogram {
+  display: none !important;
+}
+.intro-door-left,
+.intro-door-right {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.intro-screen::after {
+  border: 0 !important;
+  box-shadow: none !important;
+}
