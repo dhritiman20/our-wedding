@@ -2253,9 +2253,9 @@ body:not(.intro-locked)::after {
 .schedule-card h2 {
   margin: 0 0 .8rem;
   color: #5b2630;
-  font-family: var(--font-display);
-  font-size: clamp(1rem, 2vw, 1.35rem);
-  font-weight: 600;
+  font-family: var(--font-script);
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 400;
   letter-spacing: .11em;
   line-height: 1.35;
   text-transform: uppercase;
@@ -2264,39 +2264,52 @@ body:not(.intro-locked)::after {
   margin: 0;
   color: var(--ink);
   font-family: var(--font-serif);
-  font-size: clamp(1.15rem, 2.1vw, 1.55rem);
-  font-weight: 500;
+  font-size: clamp(1rem, 1.7vw, 1.35rem);
+  font-weight: 300;
   letter-spacing: .035em;
   line-height: 1.35;
 }
 .schedule-time {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .55rem;
+  display: block;
   margin-top: .8rem;
   color: var(--ink);
   font-family: var(--font-serif);
-  font-size: clamp(1rem, 1.8vw, 1.35rem);
-  font-weight: 500;
+  font-size: clamp(.9rem, 1.45vw, 1.15rem);
+  font-weight: 300;
   letter-spacing: .015em;
   line-height: 1.35;
-}
-.schedule-clock {
-  color: #98783b;
-  font-family: Georgia, serif;
-  font-size: 1.65em;
-  line-height: .8;
 }
 .event-location-lines { margin-top: .5rem; }
 
 @media (max-width: 640px) {
+  .schedule .event { width: 100%; max-width: none; }
   .schedule-cards {
-    grid-template-columns: 1fr;
-    max-width: 28rem;
-    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65rem;
+    width: 100%;
+    margin-bottom: 1.8rem;
   }
-  .schedule-card { padding: 1.35rem 1rem; }
-  .schedule-card h2 { margin-bottom: .55rem; }
-  .schedule-time { margin-top: .55rem; }
+  .schedule-card {
+    padding: 1rem .45rem;
+    border-radius: 18px 8px 18px 8px;
+  }
+  .schedule-card::before { inset: 5px; border-radius: 13px 5px 13px 5px; }
+  .schedule-icon { width: 1.65rem; height: 1.65rem; margin-bottom: .35rem; }
+  .schedule-card h2 {
+    font-size: clamp(1.05rem, 4vw, 1.35rem);
+    letter-spacing: .035em;
+    line-height: 1.2;
+    margin-bottom: .55rem;
+  }
+  .schedule-date, .schedule-day {
+    font-size: clamp(.85rem, 3.25vw, 1rem);
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+  .schedule-time {
+    margin-top: .55rem;
+    font-size: clamp(.72rem, 2.8vw, .9rem);
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
 }
