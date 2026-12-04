@@ -1416,7 +1416,7 @@ body:not(.intro-locked)::before {
   margin: 0 !important;
   transform: translate(-50%, -50%) scale(1);
   transform-origin: center center;
-  filter: brightness(0) saturate(100%) invert(11%) sepia(52%) saturate(2790%) hue-rotate(257deg) brightness(78%) contrast(105%) !important;
+  filter: none !important;
   animation: openingKDLogoPulse 3.2s ease-in-out infinite !important;
   pointer-events: none !important;
 }
