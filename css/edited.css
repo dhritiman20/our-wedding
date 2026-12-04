@@ -2252,13 +2252,13 @@ body:not(.intro-locked)::after {
 }
 .schedule-card h2 {
   margin: 0 0 .8rem;
-  color: #5b2630;
+  color: var(--ink);
   font-family: var(--font-script);
   font-size: clamp(1.5rem, 2.6vw, 2.1rem);
   font-weight: 400;
   letter-spacing: .11em;
   line-height: 1.35;
-  text-transform: uppercase;
+  text-transform: none;
 }
 .schedule-date, .schedule-day {
   margin: 0;
@@ -2278,6 +2278,8 @@ body:not(.intro-locked)::after {
   font-weight: 300;
   letter-spacing: .015em;
   line-height: 1.35;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1, "onum" 0;
 }
 .event-location-lines { margin-top: .5rem; }
 
