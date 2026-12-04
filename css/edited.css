@@ -2032,178 +2032,73 @@ body:not(.intro-locked)::after {
   }
 }
 
-/* FINAL REFINEMENT — preserve background proportions, remove hero monogram,
-   and create more breathing room before the wedding venue address. */
-body:not(.intro-locked)::before {
-  background-size: cover !important;
-  background-position: center center !important;
+/* OPENING SCREEN BACKGROUND UPDATE ONLY
+   Keep the existing KD monogram, TAP TO OPEN prompt, and hinged-door opening.
+   Replace only the artwork behind the doors with the ivory-and-gold floral paper. */
+.intro-screen {
+  background: #f8f4eb !important;
+}
+.intro-screen .intro-door {
+  background-color: #f8f4eb !important;
+  background-image: url("../assets/img/opening-screen-ivory-gold-floral.webp") !important;
   background-repeat: no-repeat !important;
+  background-size: 100vw 100dvh !important;
+  border: 0 !important;
+  box-shadow: none !important;
 }
-@media (max-width: 600px) {
-  body:not(.intro-locked)::before {
-    background-size: 100% 100% !important;
-    background-position: center center !important;
-  }
+.intro-screen .intro-door-left {
+  background-position: left center !important;
 }
-.hero .monogram {
-  display: none !important;
+.intro-screen .intro-door-right {
+  background-position: right center !important;
 }
-.hero {
-  justify-content: center !important;
+.intro-screen .intro-logo-button {
+  width: clamp(145px, 22vw, 230px) !important;
+  height: clamp(145px, 22vw, 230px) !important;
+  top: 43% !important;
+  left: 50% !important;
+  opacity: 1 !important;
+  transform: translate(-50%, -50%) !important;
+  background: transparent !important;
+  background-image: none !important;
+  animation: openingMonogramPulse 3.2s ease-in-out infinite !important;
+  z-index: 7 !important;
 }
-.schedule .event-location-lines {
-  margin-top: 2.5rem !important;
-}
-
-/* FINAL DETAIL POLISH — restrained botanical edge frame + softly glowing leaves. */
-@media (min-width: 601px) {
-  body:not(.intro-locked)::before {
-    background-image: url("../assets/img/ivory-botanical-marble-landscape.webp") !important;
-    background-size: cover !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
-  }
-}
-.floating-leaves .leaf {
-  background: linear-gradient(135deg, #fff4cf 0%, #e8d29a 48%, #b99a5b 100%) !important;
-  box-shadow:
-    0 0 5px rgba(255, 239, 190, .95),
-    0 0 12px rgba(225, 190, 112, .72),
-    0 0 22px rgba(205, 169, 94, .42) !important;
-  filter: drop-shadow(0 0 5px rgba(224, 192, 125, .72)) !important;
-}
-
-
-/* FINAL BOTANICAL FRAME — large corner branches stay fixed as the invitation scrolls.
-   Remove the small scattered branches baked into the previous background artwork. */
-body:not(.intro-locked)::before {
-  background-image: url("../assets/img/ivory-marble-page-background.webp") !important;
-  background-size: cover !important;
-  background-position: center center !important;
-  background-repeat: no-repeat !important;
-}
-.botanical-corners {
+.intro-screen .intro-logo-button img {
   display: block !important;
-  position: fixed !important;
-  inset: 0 !important;
-  z-index: 1 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+.intro-screen .intro-tap-hint {
+  display: block !important;
+  top: calc(43% + clamp(72px, 11vw, 116px) + 22px) !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  color: #8b7041 !important;
+  font-family: "Julius Sans One", sans-serif !important;
+  font-size: .78rem !important;
+  letter-spacing: .22em !important;
+  opacity: 1 !important;
+  z-index: 7 !important;
+}
+.intro-screen.is-opening .intro-logo-button {
+  opacity: 0 !important;
+  animation: none !important;
   pointer-events: none !important;
-  overflow: hidden !important;
 }
-.botanical-corner {
-  position: absolute !important;
-  display: block !important;
-  background-repeat: no-repeat !important;
-  background-size: contain !important;
-  opacity: 1 !important;
-}
-.botanical-corner-tl {
-  top: -1.5vh !important;
-  left: -1.2vw !important;
-  width: min(39vw, 510px) !important;
-  height: min(43vh, 430px) !important;
-  background-image: url("../assets/img/hero-botanical-tl.png") !important;
-  background-position: left top !important;
-}
-.botanical-corner-br {
-  right: -1.2vw !important;
-  bottom: -1.5vh !important;
-  width: min(39vw, 510px) !important;
-  height: min(43vh, 430px) !important;
-  background-image: url("../assets/img/hero-botanical-br.png") !important;
-  background-position: right bottom !important;
-}
-/* Keep the full invitation content above the fixed decorative frame. */
-.invitation-page { position: relative !important; z-index: 2 !important; }
-/* More visible champagne floating leaves, without changing their movement paths. */
-.floating-leaves { z-index: 3 !important; }
-.floating-leaves .leaf {
-  background: linear-gradient(135deg, #fff4cf 0%, #e9cc83 48%, #b58a3f 100%) !important;
-  box-shadow:
-    0 0 7px rgba(255, 239, 190, .98),
-    0 0 16px rgba(225, 190, 112, .82),
-    0 0 28px rgba(205, 169, 94, .58) !important;
-  filter: drop-shadow(0 0 7px rgba(224, 192, 125, .86)) !important;
-}
-@keyframes leafDrift1 {
-  0%,100% { opacity:.22; transform:translate(0,0) rotate(25deg); }
-  15% { opacity:.78; }
-  50% { opacity:.62; transform:translate(45px,75px) rotate(105deg); }
-  85% { opacity:.38; }
-}
-@keyframes leafDrift2 {
-  0%,100% { opacity:.20; transform:translate(0,0) rotate(-20deg); }
-  18% { opacity:.74; }
-  55% { opacity:.60; transform:translate(-55px,95px) rotate(-110deg); }
-  88% { opacity:.32; }
-}
-@keyframes leafDrift3 {
-  0%,100% { opacity:.22; transform:translate(0,0) rotate(40deg); }
-  20% { opacity:.76; }
-  55% { opacity:.62; transform:translate(60px,-65px) rotate(140deg); }
-  90% { opacity:.36; }
-}
-@keyframes leafDrift4 {
-  0%,100% { opacity:.20; transform:translate(0,0) rotate(-35deg); }
-  18% { opacity:.72; }
-  55% { opacity:.58; transform:translate(-70px,-80px) rotate(-125deg); }
-  90% { opacity:.34; }
-}
-@keyframes leafDrift5 {
-  0%,100% { opacity:.20; transform:translate(0,0) rotate(15deg); }
-  20% { opacity:.70; }
-  55% { opacity:.56; transform:translate(-30px,100px) rotate(90deg); }
-  90% { opacity:.32; }
+.intro-screen.is-opening .intro-tap-hint {
+  opacity: 0 !important;
 }
 @media (max-width: 600px) {
-  .botanical-corner-tl {
-    top: 0 !important; left: -2vw !important;
-    width: 43vw !important; height: 31vh !important;
+  .intro-screen .intro-logo-button {
+    width: clamp(128px, 37vw, 176px) !important;
+    height: clamp(128px, 37vw, 176px) !important;
+    top: 42% !important;
   }
-  .botanical-corner-br {
-    right: -2vw !important; bottom: 0 !important;
-    width: 43vw !important; height: 31vh !important;
+  .intro-screen .intro-tap-hint {
+    top: calc(42% + clamp(64px, 18.5vw, 88px) + 20px) !important;
+    font-size: .68rem !important;
+    letter-spacing: .17em !important;
   }
-}
-
-
-/* FINAL FIX — visible fixed botanical branches on every invitation section. */
-html, body { background-color: #faf8f2 !important; }
-body:not(.intro-locked)::before {
-  content: "" !important; position: fixed !important; inset: 0 !important;
-  z-index: 0 !important; pointer-events: none !important;
-  background: #faf8f2 !important; background-image: none !important;
-}
-.botanical-corners {
-  display: block !important; position: fixed !important; inset: 0 !important;
-  z-index: 1 !important; pointer-events: none !important; overflow: hidden !important;
-}
-.botanical-corner {
-  position: absolute !important; display: block !important;
-  background-repeat: no-repeat !important; background-size: contain !important;
-  opacity: 1 !important;
-}
-.botanical-corner-tl {
-  top: 0 !important; left: 0 !important;
-  width: min(42vw, 560px) !important; height: min(46vh, 500px) !important;
-  background-image: url("../assets/img/hero-botanical-tl.png") !important;
-  background-position: left top !important;
-}
-.botanical-corner-br {
-  right: 0 !important; bottom: 0 !important;
-  width: min(42vw, 560px) !important; height: min(46vh, 500px) !important;
-  background-image: url("../assets/img/hero-botanical-br.png") !important;
-  background-position: right bottom !important;
-}
-.invitation-page { position: relative !important; z-index: 2 !important; background: transparent !important; }
-.floating-leaves { position: fixed !important; z-index: 3 !important; pointer-events: none !important; }
-.floating-leaves .leaf {
-  opacity: .65 !important;
-  background: linear-gradient(135deg, #fff4cf 0%, #e9cc83 48%, #b58a3f 100%) !important;
-  box-shadow: 0 0 7px rgba(255,239,190,.98), 0 0 16px rgba(225,190,112,.82), 0 0 28px rgba(205,169,94,.58) !important;
-  filter: drop-shadow(0 0 7px rgba(224,192,125,.86)) !important;
-}
-@media (max-width: 600px) {
-  .botanical-corner-tl { top: 0 !important; left: 0 !important; width: 48vw !important; height: 35vh !important; }
-  .botanical-corner-br { right: 0 !important; bottom: 0 !important; width: 48vw !important; height: 35vh !important; }
 }
