@@ -2122,3 +2122,33 @@ body:not(.intro-locked)::after {
     top: calc(42% + clamp(128px, 37vw, 176px) + 20px) !important;
   }
 }
+
+/* MAIN INVITATION CORRECTION — keep the botanical paper visible after opening,
+   and remove only the duplicate KD monogram from the main hero. */
+body:not(.intro-locked) {
+  background-color: #f8f5ef !important;
+  background-image: none !important;
+}
+body:not(.intro-locked)::before {
+  content: "" !important;
+  display: block !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  opacity: 1 !important;
+  background-image: url("../assets/img/ivory-botanical-marble-background.png") !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+}
+body:not(.intro-locked) .invitation-page {
+  position: relative !important;
+  z-index: 2 !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+/* Hide the main-page monogram only; opening-screen logo remains untouched. */
+.hero .monogram {
+  display: none !important;
+}
