@@ -2102,3 +2102,23 @@ body:not(.intro-locked)::after {
     letter-spacing: .17em !important;
   }
 }
+
+
+/* FINAL TWEAK — double the opening KD monogram size only.
+   Keep the existing background, door animation and all other visuals unchanged. */
+.intro-screen .intro-logo-button {
+  width: clamp(290px, 44vw, 460px) !important;
+  height: clamp(290px, 44vw, 460px) !important;
+}
+.intro-screen .intro-tap-hint {
+  top: calc(43% + clamp(144px, 22vw, 232px) + 22px) !important;
+}
+@media (max-width: 600px) {
+  .intro-screen .intro-logo-button {
+    width: clamp(256px, 74vw, 352px) !important;
+    height: clamp(256px, 74vw, 352px) !important;
+  }
+  .intro-screen .intro-tap-hint {
+    top: calc(42% + clamp(128px, 37vw, 176px) + 20px) !important;
+  }
+}
