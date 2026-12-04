@@ -2163,3 +2163,25 @@ body:not(.intro-locked)::after {
   border: 0 !important;
   box-shadow: none !important;
 }
+
+
+/* REQUESTED MOBILE COVER UPDATE — invitation wording + softly glowing leaves.
+   Existing names, centered position, date, corner botanicals and layout remain unchanged. */
+.hero .hero-invitation {
+  display:block !important; width:min(88%,620px) !important; margin:0 auto 1.05rem !important;
+  padding:0 !important; color:#77664a !important; font-family:inherit !important;
+  font-size:clamp(.82rem,2.4vw,1.02rem) !important; font-weight:500 !important;
+  line-height:1.85 !important; letter-spacing:.19em !important; text-align:center !important;
+  text-transform:uppercase !important; position:relative !important; z-index:4 !important;
+}
+.floating-leaves .leaf {
+  box-shadow:0 0 5px rgba(221,190,112,.48),0 0 12px rgba(221,190,112,.36),0 0 20px rgba(221,190,112,.18) !important;
+  filter:drop-shadow(0 0 3px rgba(238,214,155,.58)) drop-shadow(0 0 8px rgba(221,190,112,.34)) !important;
+}
+@media (max-width:600px) {
+  .hero .hero-invitation { width:88% !important; margin-bottom:.9rem !important; font-size:clamp(.78rem,3.05vw,.96rem) !important; line-height:1.75 !important; letter-spacing:.14em !important; }
+  .floating-leaves .leaf {
+    box-shadow:0 0 6px rgba(221,190,112,.52),0 0 14px rgba(221,190,112,.38),0 0 22px rgba(221,190,112,.20) !important;
+    filter:drop-shadow(0 0 3px rgba(238,214,155,.62)) drop-shadow(0 0 9px rgba(221,190,112,.38)) !important;
+  }
+}
