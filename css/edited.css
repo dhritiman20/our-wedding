@@ -2187,10 +2187,10 @@ body:not(.intro-locked)::after {
 }
 
 
-/* MOBILE ONLY — move invitation wording down by half the gap while keeping the names and all following elements fixed. */
+/* MOBILE ONLY — move invitation wording down modestly while preserving the names' position. */
 @media (max-width:600px) {
   .hero .hero-invitation {
-    margin-top:6rem !important;
-    margin-bottom:calc(.9rem - 6rem) !important;
+    margin-top:3rem !important;
+    margin-bottom:calc(.9rem - 3rem) !important;
   }
 }
