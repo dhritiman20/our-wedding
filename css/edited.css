@@ -2123,32 +2123,27 @@ body:not(.intro-locked)::after {
   }
 }
 
-/* MAIN INVITATION CORRECTION — keep the botanical paper visible after opening,
-   and remove only the duplicate KD monogram from the main hero. */
-body:not(.intro-locked) {
-  background-color: #f8f5ef !important;
-  background-image: none !important;
-}
-body:not(.intro-locked)::before {
+
+/* RESTORE THE ORIGINAL MAIN-PAGE EDGE FLOWERS.
+   These are the two original corner PNGs; fixed so they remain visible while scrolling. */
+body:not(.intro-locked)::after {
   content: "" !important;
   display: block !important;
   position: fixed !important;
   inset: 0 !important;
-  z-index: 0 !important;
+  z-index: 1 !important;
   pointer-events: none !important;
-  opacity: 1 !important;
-  background-image: url("../assets/img/ivory-botanical-marble-background.png") !important;
-  background-repeat: no-repeat !important;
-  background-position: center center !important;
-  background-size: 100% 100% !important;
+  background-image:
+    url("../assets/img/hero-botanical-br.png"),
+    url("../assets/img/hero-botanical-tl.png") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: right bottom, left top !important;
+  background-size: clamp(230px, 39vw, 560px) auto, clamp(230px, 39vw, 560px) auto !important;
+  opacity: .95 !important;
 }
-body:not(.intro-locked) .invitation-page {
-  position: relative !important;
-  z-index: 2 !important;
-  background: transparent !important;
-  background-image: none !important;
-}
-/* Hide the main-page monogram only; opening-screen logo remains untouched. */
-.hero .monogram {
-  display: none !important;
+@media (max-width: 600px) {
+  body:not(.intro-locked)::after {
+    background-size: 58vw auto, 58vw auto !important;
+    opacity: .95 !important;
+  }
 }
