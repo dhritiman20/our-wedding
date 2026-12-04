@@ -2187,10 +2187,20 @@ body:not(.intro-locked)::after {
 }
 
 
-/* MOBILE ONLY — move invitation wording down modestly while preserving the names' position. */
+/* MOBILE LAYOUT CORRECTION — keep the invitation wording in its own
+   anchored area above the names. It no longer participates in the flex
+   spacing calculation, so it cannot overlap the names at different heights. */
 @media (max-width:600px) {
+  .hero {
+    position:relative !important;
+  }
   .hero .hero-invitation {
-    margin-top:3rem !important;
-    margin-bottom:calc(.9rem - 3rem) !important;
+    position:absolute !important;
+    top:20% !important;
+    left:50% !important;
+    transform:translateX(-50%) !important;
+    width:88% !important;
+    margin:0 !important;
+    z-index:4 !important;
   }
 }
