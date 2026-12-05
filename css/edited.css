@@ -2410,3 +2410,25 @@ html, body {
   filter: none !important;
   -webkit-filter: none !important;
 }
+
+
+/* INVITATION MESSAGE TYPOGRAPHY — match the spaced serif style of the cover invitation */
+.invitation-message .invitation-opening,
+.invitation-message .invitation-request {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(.82rem, 2.4vw, 1.02rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.85 !important;
+  letter-spacing: .19em !important;
+  text-transform: uppercase !important;
+  color: #77664a !important;
+}
+
+@media (max-width: 600px) {
+  .invitation-message .invitation-opening,
+  .invitation-message .invitation-request {
+    font-size: clamp(.72rem, 3.05vw, .96rem) !important;
+    line-height: 1.75 !important;
+    letter-spacing: .14em !important;
+  }
+}
