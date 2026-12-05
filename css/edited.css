@@ -2628,3 +2628,50 @@ body:not(.intro-locked)::after {
     white-space: nowrap !important;
   }
 }
+
+
+/* DECEMBER 5 STORY NOTE COPY + EVEN SPACING — preserve all other sections. */
+.story-card-back {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.story-letter-content {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-evenly !important;
+  align-items: stretch !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  box-sizing: border-box !important;
+  padding: clamp(8px, 1.5vh, 18px) 0 !important;
+  gap: clamp(10px, 1.7vh, 18px) !important;
+}
+.story-letter-content > p:not(.story-claim) {
+  margin: 0 !important;
+  font-size: clamp(1.08rem, 1.85vw, 1.38rem) !important;
+  line-height: 1.45 !important;
+}
+.story-letter-content .story-claim {
+  margin: 0 !important;
+  line-height: 1.2 !important;
+  font-size: clamp(1.4rem, 3vw, 1.8rem) !important;
+}
+.story-letter-content .story-claim span {
+  margin-top: 0 !important;
+  font-size: clamp(1.7rem, 3.8vw, 2.15rem) !important;
+}
+.story-card-close {
+  align-self: center !important;
+  margin-top: 0 !important;
+}
+@media (max-width: 600px) {
+  .story-card-back { padding: 22px 18px !important; }
+  .story-letter-content { gap: 12px !important; padding: 6px 0 !important; }
+  .story-letter-content > p:not(.story-claim) {
+    font-size: 1.04rem !important;
+    line-height: 1.4 !important;
+  }
+  .story-letter-content .story-claim { font-size: 1.38rem !important; }
+  .story-letter-content .story-claim span { font-size: 1.72rem !important; }
+}
