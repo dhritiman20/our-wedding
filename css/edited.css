@@ -2461,3 +2461,57 @@ html, body {
     letter-spacing: .14em !important;
   }
 }
+
+
+/* FINAL COVER ALIGNMENT — remove the introductory copy and centre the names/date cluster.
+   Uses dynamic viewport units on phones so the cover remains centred as browser bars move. */
+.hero {
+  width: 100% !important;
+  min-height: 100vh !important; /* fallback */
+  min-height: 100svh !important;
+  min-height: 100dvh !important;
+  box-sizing: border-box !important;
+  margin-inline: auto !important;
+  padding: 2rem 1.25rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+.hero .hero-invitation {
+  display: none !important;
+}
+.hero h1,
+.hero .hero-date,
+.hero .date-ornament {
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  transform: none !important;
+  align-self: center !important;
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+@media (max-width: 600px) {
+  .hero {
+    width: 100vw !important;
+    min-height: 100vh !important; /* fallback */
+    min-height: 100svh !important;
+    min-height: 100dvh !important;
+    padding: 1.5rem 1rem !important;
+    justify-content: center !important;
+    gap: 0 !important;
+  }
+  .hero h1 {
+    max-width: 100% !important;
+    margin-top: 0 !important;
+  }
+  .hero .hero-date {
+    margin-top: .9rem !important;
+  }
+  .hero .date-ornament {
+    margin-top: 1rem !important;
+  }
+}
