@@ -2617,3 +2617,14 @@ body:not(.intro-locked)::after {
     line-height: 1.42 !important;
   }
 }
+
+/* FINAL MOBILE PARENT-LINE FIT — keep both family details identical
+   and on one line without changing the names or invitation spacing. */
+@media (max-width: 600px) {
+  .invitation-message .invitation-family {
+    font-size: clamp(.64rem, 2.75vw, .72rem) !important;
+    line-height: 1.35 !important;
+    letter-spacing: .01em !important;
+    white-space: nowrap !important;
+  }
+}
