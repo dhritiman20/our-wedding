@@ -2735,3 +2735,34 @@ body:not(.intro-locked)::after {
     letter-spacing: .17em !important;
   }
 }
+
+
+/* TARGETED MOBILE TYPOGRAPHY FIX — invitation wording and Venue heading only. */
+.invitation-message .invitation-opening,
+.invitation-message .invitation-request {
+  font-size: clamp(.82rem, 1.45vw, 1rem) !important;
+  letter-spacing: .12em !important;
+  line-height: 1.6 !important;
+}
+
+.venue-label {
+  font-family: var(--font-script, "Pinyon Script", cursive) !important;
+  font-size: clamp(1.55rem, 4.6vw, 2rem) !important;
+  font-weight: 400 !important;
+  letter-spacing: .11em !important;
+  text-transform: none !important;
+}
+
+@media (max-width: 600px) {
+  .invitation-message .invitation-opening,
+  .invitation-message .invitation-request {
+    font-size: .8rem !important;
+    letter-spacing: .105em !important;
+    line-height: 1.6 !important;
+  }
+
+  .venue-label {
+    font-size: 1.55rem !important;
+    letter-spacing: .11em !important;
+  }
+}
