@@ -2432,3 +2432,32 @@ html, body {
     letter-spacing: .14em !important;
   }
 }
+
+
+/* FINAL SPACING + WITH TYPOGRAPHY REFINEMENT — 05 DEC 2026 */
+/* Make the gap from line 1 to line 2 equal to the line spacing
+   between the two lines of the invitation request. */
+.invitation-message .invitation-opening {
+  margin-bottom: 0 !important;
+}
+
+/* Match “with” to the same spaced Cormorant Garamond treatment
+   used by the opening invitation lines. */
+.invitation-message .invitation-with {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(.82rem, 2.4vw, 1.02rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.85 !important;
+  letter-spacing: .19em !important;
+  text-transform: uppercase !important;
+  color: #77664a !important;
+  margin: .55rem 0 !important;
+}
+
+@media (max-width: 600px) {
+  .invitation-message .invitation-with {
+    font-size: clamp(.72rem, 3.05vw, .96rem) !important;
+    line-height: 1.75 !important;
+    letter-spacing: .14em !important;
+  }
+}
