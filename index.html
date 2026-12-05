@@ -167,13 +167,10 @@
       <section class="quote reveal">
         <p>"And then choosing each other, every day,<br>as if for the first time."</p>
       </section>
+      <div class="quote-return-wrap">
+        <button class="quote-return-top" id="quote-return-top" type="button" aria-label="Scroll back to the top">↑ <span>Back to top</span></button>
+      </div>
     </main>
-
-    <footer class="footer">
-      <p class="footer-names">Kingkham &amp; Dhritiman</p>
-      <p class="footer-date">18 . 01 . 2027 · Silonijan</p>
-      <p class="footer-demo">Our Wedding</p>
-    </footer>
   </div>
 
   <!-- Background music: starts only after the visitor opens the invitation. -->
@@ -295,6 +292,14 @@
           if (event.key === "ArrowRight") { event.preventDefault(); showSlide(activeIndex + 1); }
         });
         showSlide(0);
+      }
+
+      // Small return-to-top control after the closing invitation quote.
+      const returnTop = document.getElementById("quote-return-top");
+      if (returnTop) {
+        returnTop.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
       }
 
       // Fixed music control remains available throughout the invitation.
