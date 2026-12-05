@@ -2515,3 +2515,60 @@ html, body {
     margin-top: 1rem !important;
   }
 }
+
+
+/* MOBILE INVITATION PAGE — keep the full couple/family message together
+   on one viewport; begin the countdown on the following screen. */
+@media (max-width: 600px) {
+  .invitation-message {
+    width: 94% !important;
+    min-height: 100vh !important; /* fallback */
+    min-height: 100svh !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+    padding: 1.25rem .35rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    line-height: 1.45 !important;
+  }
+
+  .invitation-message .invitation-name {
+    font-size: clamp(1.8rem, 7vw, 2.05rem) !important;
+    line-height: 1.22 !important;
+    margin-top: .12rem !important;
+  }
+
+  .invitation-message .invitation-family {
+    font-size: .73rem !important;
+    line-height: 1.38 !important;
+  }
+
+  .invitation-message .invitation-opening {
+    margin-bottom: 0 !important;
+  }
+
+  .invitation-message .invitation-request {
+    margin-bottom: .55rem !important;
+  }
+
+  .invitation-message .invitation-with {
+    margin: .38rem 0 !important;
+  }
+
+  .countdown {
+    min-height: 100vh !important; /* fallback */
+    min-height: 100svh !important;
+    box-sizing: border-box !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+}
