@@ -2704,3 +2704,34 @@ body:not(.intro-locked)::after {
   font-size: clamp(1.05rem, 3.2vw, 1.3rem) !important;
   line-height: 1.45 !important;
 }
+
+
+/* FINAL REQUEST — targeted emphasis and venue label only. */
+.invitation-message .invitation-opening,
+.invitation-message .invitation-request {
+  font-weight: 700 !important;
+}
+
+.schedule-card h2 {
+  font-weight: 700 !important;
+}
+
+.venue-label {
+  margin: 1.45rem auto .35rem !important;
+  color: var(--theme-gold-deep, #806d4a) !important;
+  font-family: "Julius Sans One", "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(1.35rem, 2.4vw, 1.65rem) !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .2em !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+}
+@media (max-width: 600px) {
+  .venue-label {
+    margin-top: 1.2rem !important;
+    margin-bottom: .3rem !important;
+    font-size: 1.28rem !important;
+    letter-spacing: .17em !important;
+  }
+}
