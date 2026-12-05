@@ -2557,3 +2557,63 @@ body:not(.intro-locked)::after {
     padding: 3rem 18px !important;
   }
 }
+
+
+/* FINAL TYPOGRAPHY CORRECTION — invitation details only.
+   Preserve the current centred viewport and all other page styling. */
+.invitation-message .invitation-opening,
+.invitation-message .invitation-request,
+.invitation-message .invitation-with {
+  color: #806d4a !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: clamp(.98rem, 1.65vw, 1.12rem) !important;
+  font-weight: 400 !important;
+  letter-spacing: .19em !important;
+  line-height: 1.75 !important;
+  text-transform: uppercase !important;
+}
+
+.invitation-message .invitation-opening {
+  margin-bottom: .55rem !important;
+}
+
+.invitation-message .invitation-request {
+  margin-bottom: .85rem !important;
+}
+
+.invitation-message .invitation-with {
+  margin: .48rem 0 !important;
+}
+
+.invitation-message .invitation-name {
+  font-family: "Darleston", "Bodoni 72", "Brush Script MT", cursive !important;
+  font-size: clamp(2.05rem, 3.8vw, 2.45rem) !important;
+  font-weight: 400 !important;
+  line-height: 1.18 !important;
+  margin-top: .12rem !important;
+}
+
+@media (max-width: 600px) {
+  .invitation-message {
+    padding-top: max(1rem, env(safe-area-inset-top)) !important;
+    padding-bottom: max(1rem, env(safe-area-inset-bottom)) !important;
+  }
+
+  .invitation-message .invitation-opening,
+  .invitation-message .invitation-request,
+  .invitation-message .invitation-with {
+    font-size: clamp(.88rem, 3.35vw, 1.02rem) !important;
+    letter-spacing: .16em !important;
+    line-height: 1.7 !important;
+  }
+
+  .invitation-message .invitation-name {
+    font-size: clamp(2.05rem, 6vw, 2.3rem) !important;
+    line-height: 1.16 !important;
+  }
+
+  .invitation-message .invitation-family {
+    font-size: clamp(.76rem, 3.25vw, .84rem) !important;
+    line-height: 1.42 !important;
+  }
+}
